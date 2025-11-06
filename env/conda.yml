@@ -1,0 +1,27 @@
+name: chronos
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - pytorch
+  - lifelines
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - pip
+  - pip:
+      - pycox
+      - causalml
+      - econml
+      - pyro-ppl
+      - tyro
+      - hydra-core
+      - mlflow
+      - pyyaml
+      - joblib
+      - streamlit
+

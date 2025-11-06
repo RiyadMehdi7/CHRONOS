@@ -1,0 +1,13 @@
+name: fairness_parity
+simulator:
+  n_employees: 500
+  months: 24
+  confounding: 0.4
+  delay: 2
+  fairness_groups: [A, B, C]
+policy:
+  type: linucb
+  alpha: 1.2
+  cost_weight: 0.003
+  fairness_penalty: 0.1
+

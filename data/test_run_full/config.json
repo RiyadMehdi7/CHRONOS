@@ -1,0 +1,18 @@
+{
+  "n_employees": 100,
+  "months": 6,
+  "confounding": 0.3,
+  "delay": 2,
+  "costs": {
+    "none": 0.0,
+    "raise": 500.0,
+    "mentor": 150.0,
+    "team_move": 300.0
+  },
+  "monthly_budget": 10000.0,
+  "seed": 0,
+  "fairness_groups": [
+    "A",
+    "B"
+  ]
+}

@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronos"
+version = "0.1.0"
+description = "CHRONOS: A causal–reinforcement temporal framework for employee retention"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Riyad Mehdiyev", email = "riyad@churnvision.tech" }
+]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "torch",
+  "lifelines",
+  "matplotlib",
+  "seaborn",
+  "statsmodels",
+  "pycox",
+  "causalml",
+  "econml",
+  "pyro-ppl",
+  "tyro",
+  "hydra-core",
+  "mlflow",
+  "pyyaml",
+  "joblib",
+  "streamlit"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "pytest-cov",
+  "black",
+  "ruff",
+  "mypy"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

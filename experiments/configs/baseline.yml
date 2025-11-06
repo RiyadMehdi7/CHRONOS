@@ -1,0 +1,18 @@
+name: baseline
+simulator:
+  n_employees: 500
+  months: 24
+  confounding: 0.3
+  delay: 2
+  costs: [500, 150, 300]
+  budget: 10000
+models:
+  - type: cox
+    out: experiments/cox_run
+  - type: dr_learner
+    out: experiments/dr_run
+policy:
+  type: linucb
+  alpha: 1.0
+  cost_weight: 0.002
+
